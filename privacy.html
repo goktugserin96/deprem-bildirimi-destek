@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Deprem Bildirimi TR</title><style>
+:root { color-scheme: light dark; --ink:#1b1b21; --muted:#5d5e67; --bg:#f6f6fb; --card:#fff; --link:#2f4fd8; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e4e1ea; --muted:#a9a8b3; --bg:#121318; --card:#1c1d23; --link:#b8c3ff; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+h1 { font-size:1.8em; line-height:1.25; margin:0 0 8px; }
+h2 { font-size:1.2em; margin:32px 0 8px; }
+p, li { color:var(--ink); }
+em { color:var(--muted); font-style:normal; }
+a { color:var(--link); word-break:break-word; }
+.card { background:var(--card); border-radius:16px; padding:20px 24px; margin:16px 0; }
+nav { margin-top:32px; color:var(--muted); font-size:.95em; }
+</style></head>
+<body><main>
+<h1>Privacy Policy — Deprem Bildirimi TR</h1>
+<p><em>Last updated: 17 December 2026</em></p>
+<h2>The short version</h2>
+<p>Deprem Bildirimi TR shows recent earthquakes in and around Türkiye. There is no account and no sign-in, and the app never asks for your name, e-mail, phone number or ID number. Your location is used only on your phone and is never sent to us or anyone else.</p>
+<p>What does leave your phone: requests for earthquake data and map images, crash and usage reports (you can turn them off), a notification token for alerts while the app is closed, and what the advertising SDK sends to show ads. Each is described below.</p>
+<h2>Your location</h2>
+<p>With your permission the app reads your location while it is open and uses it on the phone only:</p>
+<ul><li>to show how far away and in which direction each earthquake is, and the one nearest to you;</li><li>to name your province, from the 81 province centres built into the app;</li><li>to choose which earthquakes to alert you about while the app is open (your distance setting);</li><li>to switch ads off for 24 hours after a strong earthquake near you (see Advertising).</li></ul>
+<p>Your coordinates are not kept after the app closes and are not sent to any server. The places on your watch list (a name you choose and a point on the map) are stored on your phone and are not sent anywhere either. The app works fully without location permission.</p>
+<p>Two things relate to where you are without sending your coordinates to us: when you move the map to your area, the map images of that area are downloaded (see Map); and the "Güvendeyim" message you can prepare in the preparedness guide includes your location if the app knows it, but your phone's messaging app sends it, and only if you choose to.</p>
+<h2>Earthquake data</h2>
+<p>Earthquakes come from the open data of AFAD (Disaster and Emergency Management Presidency of Türkiye). The app asks AFAD's service for the earthquakes of the chosen time window; the request carries nothing about you. Deprem Bildirimi TR is not an official AFAD app.</p>
+<h2>Map</h2>
+<p>Map images come from OpenFreeMap (map data © OpenStreetMap contributors, OpenMapTiles). Like any web map, the phone downloads the pieces of the map for the area on screen; your coordinates are not part of the request.</p>
+<h2>Alerts</h2>
+<p>While the app is open, alerts are created on your phone from your magnitude threshold, your distance setting and your quiet hours, around your location and your watched places.</p>
+<p>While the app is closed, alerts arrive as push notifications through Firebase Cloud Messaging (Google). For this the phone receives a notification token from Firebase and subscribes to a single topic named after your magnitude threshold (for example "quake_4plus"); turning alerts off removes the subscription. Our sender checks AFAD every minute and sends each new earthquake between 34° and 44° N and between 24° and 46.5° E (Türkiye and about 150 km around it) of at least M4.0, and at least M4.5 between 23:00 and 07:00 Turkey time, to the topics of every threshold it reaches. The sender never receives your token, your location or anything else from your phone, so it cannot apply your distance setting or your own quiet hours. An alert that cannot be delivered within 3 hours is dropped.</p>
+<h2>Crash and usage reports</h2>
+<p>The app uses Firebase Crashlytics and Firebase Analytics (Google) to find crashes and to see which screens are used. A crash report contains the error, the app version, the device model and the system version. Usage reports contain which screens are opened and, when you open an earthquake, only its magnitude band, never its place; plus what Firebase Analytics collects for every app, such as an app-instance identifier, the device model, the system version and an approximate region derived from the IP address. Neither contains your location or your identity.</p>
+<p>You can turn both off in Settings › Kilitlenme ve kullanım raporları; then nothing is sent.</p>
+<h2>Advertising</h2>
+<p>The app shows ads only in calm moments: one banner under the map and at most one ad in the earthquake list. There are no ads on an earthquake's details, in the preparedness guide, in Settings, on the notification check or on the subscription screen; none in a session you open by tapping a notification; and none for 24 hours after an earthquake of M5.0 or more within 200 km of you or a watched place, or of M6.0 or more in or around Türkiye.</p>
+<p>Ads are served by <strong>Google AdMob</strong>. To show and measure ads, the Google Mobile Ads SDK may collect and process your IP address, device and system information, and how you interact with the ads. The app does not ask for permission to track you, so your device's advertising identifier is not shared. The video you can choose to watch in Settings ("Video izle, 24 saat reklamsız") is served by AdMob as well. Ads are limited to content suitable for most audiences (rated PG at most).</p>
+<p>In the European Economic Area, the United Kingdom and Switzerland you are asked for consent first, and you can change your choice at any time under Settings › Reklam tercihleri.</p>
+<p>That processing is governed by Google's policies:</p>
+<ul><li>Google Privacy Policy — <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li>How Google uses information from sites or apps that use its services — <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li></ul>
+<h2>Ad-free subscription</h2>
+<p>The optional ad-free subscription is bought and managed through the App Store with your Apple Account. Apple takes the payment: the app never sees your card details or your Apple Account. It only checks on your phone whether a subscription is active, and remembers the answer so that it also works offline. Every earthquake feature is free without it.</p>
+<h2>Update check</h2>
+<p>When it starts, the app downloads a small settings file from this site to learn whether an update is required. The request carries nothing about you.</p>
+<h2>Stored on your phone</h2>
+<p>Your settings, your watch list, the last earthquake list (for offline use), the earthquakes you were already alerted about, your preparedness checklist, a count of app sessions, the subscription state and the ad-free time windows stay on your phone. Deleting the app deletes them.</p>
+<h2>Sharing and messages</h2>
+<p>The share button, the "Güvendeyim" message and "Uygunsuz reklamı bildir" open your phone's own share sheet, messaging app or e-mail app with a prepared text. Nothing is sent unless you send it.</p>
+<h2>Children</h2>
+<p>Deprem Bildirimi TR is not directed at children under 13 and does not knowingly collect personal information from them.</p>
+<h2>Disclaimer</h2>
+<p>Deprem Bildirimi TR is not an early-warning system. Alerts are sent after an earthquake has been recorded and published by AFAD, and they can be late or missed. In an emergency call 112.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top will be updated.</p>
+<h2>Contact</h2>
+<p><a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a></p><nav><a href="./">Support</a> · <a href="gizlilik.html">Türkçe</a></nav>
+</main></body></html>

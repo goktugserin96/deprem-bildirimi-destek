@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Deprem Bildirimi TR</title><style>
+:root { color-scheme: light dark; --ink:#1b1b21; --muted:#5d5e67; --bg:#f6f6fb; --card:#fff; --link:#2f4fd8; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e4e1ea; --muted:#a9a8b3; --bg:#121318; --card:#1c1d23; --link:#b8c3ff; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+h1 { font-size:1.8em; line-height:1.25; margin:0 0 8px; }
+h2 { font-size:1.2em; margin:32px 0 8px; }
+p, li { color:var(--ink); }
+em { color:var(--muted); font-style:normal; }
+a { color:var(--link); word-break:break-word; }
+.card { background:var(--card); border-radius:16px; padding:20px 24px; margin:16px 0; }
+nav { margin-top:32px; color:var(--muted); font-size:.95em; }
+</style></head>
+<body><main>
+<h1>Gizlilik Politikası — Deprem Bildirimi TR</h1>
+<p><em>Son güncelleme: 17 Aralık 2026</em></p>
+<h2>Kısaca</h2>
+<p>Deprem Bildirimi TR, Türkiye ve yakın çevresindeki son depremleri gösterir. Hesap yoktur, giriş yoktur; uygulama adını, e-postanı, telefon numaranı ya da TC kimlik numaranı hiç sormaz. Konumun yalnız telefonunda kullanılır; bize ya da başka birine gönderilmez.</p>
+<p>Telefonundan çıkanlar şunlardır: deprem verisi ve harita görüntüsü istekleri, kapatabileceğin kilitlenme ve kullanım raporları, uygulama kapalıyken uyarı için bir bildirim jetonu ve reklam göstermek için reklam yazılımının gönderdikleri. Hepsi aşağıda anlatılıyor.</p>
+<h2>Konumun</h2>
+<p>İzin verirsen uygulama açıkken konumunu okur ve yalnız telefonunda şunlar için kullanır:</p>
+<ul><li>depremlerin sana uzaklığını, yönünü ve sana en yakın depremi göstermek;</li><li>uygulamaya gömülü 81 il merkezi listesinden bulunduğun ili bulmak;</li><li>uygulama açıkken hangi depremler için uyarı vereceğine karar vermek (mesafe ayarın);</li><li>yakınında güçlü bir deprem olunca reklamları 24 saat kapatmak (bkz. Reklamlar).</li></ul>
+<p>Koordinatların uygulama kapanınca saklanmaz ve hiçbir sunucuya gönderilmez. Takip listene eklediğin yerler (verdiğin ad ve haritadaki nokta) da yalnız telefonunda saklanır, hiçbir yere gönderilmez. Konum izni vermesen de uygulamanın tamamı çalışır.</p>
+<p>Koordinatlarını bize göndermeden nerede olduğunla ilgili iki durum var: haritayı kendi bölgene getirdiğinde o bölgenin harita görüntüleri indirilir (bkz. Harita); hazırlık rehberinden hazırlayabileceğin "Güvendeyim" mesajı da uygulama konumunu biliyorsa konumunu içerir, ama mesajı telefonunun mesaj uygulaması gönderir ve yalnız sen gönderirsen gider.</p>
+<h2>Deprem verisi</h2>
+<p>Deprem bilgileri AFAD'ın (Afet ve Acil Durum Yönetimi Başkanlığı) açık verisinden alınır. Uygulama AFAD'ın servisinden seçtiğin zaman aralığındaki depremleri ister; bu istek seninle ilgili hiçbir şey taşımaz. Deprem Bildirimi TR resmî bir AFAD uygulaması değildir.</p>
+<h2>Harita</h2>
+<p>Harita görüntüleri OpenFreeMap'ten gelir (harita verisi © OpenStreetMap katkıda bulunanları, OpenMapTiles). Her web haritasında olduğu gibi telefon, ekranda görünen bölgenin harita parçalarını indirir; koordinatların bu isteğe eklenmez.</p>
+<h2>Uyarılar</h2>
+<p>Uygulama açıkken uyarılar, büyüklük eşiğine, mesafe ayarına ve gece sessizliğine göre, konumun ve takip listendeki yerler çevresinde telefonunda üretilir.</p>
+<p>Uygulama kapalıyken uyarılar Firebase Cloud Messaging (Google) üzerinden anlık bildirim olarak gelir. Bunun için telefon Firebase'den bir bildirim jetonu alır ve yalnız büyüklük eşiğinin adını taşıyan tek bir konuya abone olur (örneğin "quake_4plus"); uyarıları kapatınca abonelik kaldırılır. Göndericimiz her dakika AFAD'a bakar ve 34–44° K ile 24–46,5° D arasındaki (Türkiye ve yaklaşık 150 km çevresi), en az M4,0 (Türkiye saatiyle 23:00–07:00 arası en az M4,5) her yeni depremi, büyüklüğünün ulaştığı her eşiğin konusuna gönderir. Gönderici telefonundan jetonunu, konumunu ya da başka bir şeyi hiç almaz; bu yüzden mesafe ayarını ve kendi gece sessizliğini uygulayamaz. 3 saat içinde ulaştırılamayan uyarı düşer.</p>
+<h2>Kilitlenme ve kullanım raporları</h2>
+<p>Uygulama, çökmeleri bulmak ve hangi ekranların kullanıldığını görmek için Firebase Crashlytics ve Firebase Analytics (Google) kullanır. Kilitlenme raporunda hata, uygulama sürümü, cihaz modeli ve sistem sürümü bulunur. Kullanım raporunda hangi ekranların açıldığı ve bir depremi açtığında yalnızca büyüklük aralığı bulunur, yeri asla bulunmaz; buna ek olarak Firebase Analytics'in her uygulamada topladıkları gelir: uygulama kurulum kimliği, cihaz modeli, sistem sürümü ve IP adresinden çıkarılan yaklaşık bölge gibi. İkisinde de konumun ya da kimliğin bulunmaz.</p>
+<p>İkisini de Ayarlar › Kilitlenme ve kullanım raporları'ndan kapatabilirsin; kapatınca hiçbir şey gönderilmez.</p>
+<h2>Reklamlar</h2>
+<p>Uygulama reklamı yalnız sakin anlarda gösterir: haritanın altında bir banner ve deprem listesinde en fazla bir reklam. Deprem detayında, hazırlık rehberinde, Ayarlar'da, bildirim kontrolünde ve abonelik ekranında reklam yoktur; bir bildirime dokunarak açtığın oturumda hiç reklam yoktur; sana ya da takip listendeki bir yere 200 km içinde M5,0 ve üzeri ya da Türkiye ve çevresinde M6,0 ve üzeri bir deprem olunca 24 saat reklam yoktur.</p>
+<p>Reklamları <strong>Google AdMob</strong> sunar. Reklam göstermek ve ölçmek için Google Mobile Ads yazılımı IP adresini, cihaz ve sistem bilgilerini ve reklamlarla nasıl etkileşimde bulunduğunu toplayıp işleyebilir. Uygulama seni izlemek için izin istemez; bu yüzden cihazının reklam kimliği paylaşılmaz. Ayarlar'dan isteğe bağlı izleyebileceğin video ("Video izle, 24 saat reklamsız") da AdMob'dan gelir. Reklamlar çoğu izleyiciye uygun içerikle sınırlıdır (en fazla PG).</p>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de önce onayın istenir; seçimini istediğin zaman Ayarlar › Reklam tercihleri'nden değiştirebilirsin.</p>
+<p>Bu işleme Google'ın politikalarına tabidir:</p>
+<ul><li>Google Gizlilik Politikası — <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li>Google'ın, hizmetlerini kullanan site ve uygulamalardaki bilgileri nasıl kullandığı — <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li></ul>
+<h2>Reklamsız abonelik</h2>
+<p>İsteğe bağlı reklamsız abonelik, Apple Hesabınla App Store üzerinden alınır ve yönetilir. Ödemeyi Apple alır: uygulama kart bilgilerini ya da Apple Hesabını hiç görmez. Yalnız telefonunda etkin bir abonelik olup olmadığını kontrol eder ve çevrimdışıyken de çalışsın diye cevabı hatırlar. Depremle ilgili her özellik aboneliksiz de ücretsizdir.</p>
+<h2>Güncelleme kontrolü</h2>
+<p>Uygulama açılırken, güncelleme gerekip gerekmediğini öğrenmek için bu siteden küçük bir ayar dosyası indirir. Bu istek seninle ilgili hiçbir şey taşımaz.</p>
+<h2>Telefonunda saklananlar</h2>
+<p>Ayarların, takip listen, çevrimdışı kullanım için son deprem listesi, daha önce uyarı aldığın depremler, hazırlık kontrol listen, uygulama oturum sayısı, abonelik durumu ve reklamsız süreler yalnız telefonunda kalır. Uygulamayı silince bunlar da silinir.</p>
+<h2>Paylaşım ve mesajlar</h2>
+<p>Paylaş düğmesi, "Güvendeyim" mesajı ve "Uygunsuz reklamı bildir", hazır bir metinle telefonunun kendi paylaşım sayfasını, mesaj ya da e-posta uygulamasını açar. Sen göndermedikçe hiçbir şey gitmez.</p>
+<h2>KVKK (6698 sayılı Kişisel Verilerin Korunması Kanunu)</h2>
+<p><strong>Veri sorumlusu:</strong> Deprem Bildirimi TR'nin geliştiricisi. İletişim: <a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a></p>
+<p><strong>İşlenen veriler ve amaçları:</strong> Kilitlenme raporları ve kullanım istatistikleri (uygulamayı çalışır ve kullanışlı tutmak), bildirim jetonu ve eşik konusu (uygulama kapalıyken deprem uyarısı göndermek), abonelik durumu (reklamları kaldırmak). Konumun ve takip listen yalnız telefonunda işlenir; bize ulaşmaz.</p>
+<p><strong>Hukuki sebepler:</strong> Kilitlenme ve kullanım raporlarında meşru menfaat (KVKK m. 5/2-f; Ayarlar'dan kapatılabilir), uyarılarda ve abonelikte istediğin hizmetin sunulması (m. 5/2-c). Reklam verisini Google, kendi veri sorumluluğunda işler.</p>
+<p><strong>Yurt dışına aktarım:</strong> Firebase ve AdMob hizmetleri Google tarafından sağlanır; bu veriler Google'ın Türkiye dışındaki sunucularında, Google'ın hizmet ve veri işleme koşullarına göre işlenebilir. Kilitlenme ve kullanım raporlarını kapatarak bu verilerin gönderilmesini durdurabilirsin.</p>
+<p><strong>Saklama:</strong> Telefonundaki veriler sen uygulamayı silene kadar kalır. Firebase ve AdMob verileri Google'ın saklama sürelerine göre tutulur.</p>
+<p><strong>Hakların (KVKK m. 11):</strong> Kişisel verinin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, yurt içinde ya da yurt dışında aktarıldığı üçüncü kişileri bilme, eksik ya da yanlış işlenmişse düzeltilmesini isteme, silinmesini ya da yok edilmesini isteme, bu işlemlerin aktarılan üçüncü kişilere bildirilmesini isteme, otomatik sistemlerle analiz sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme yüzünden zarara uğrarsan zararın giderilmesini isteme haklarına sahipsin. Başvurunu <a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a> adresine yazabilirsin; en geç 30 gün içinde cevap verilir.</p>
+<h2>Çocuklar</h2>
+<p>Deprem Bildirimi TR 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamaz.</p>
+<h2>Sorumluluk reddi</h2>
+<p>Deprem Bildirimi TR bir erken uyarı sistemi değildir. Uyarılar, deprem AFAD tarafından kaydedilip yayımlandıktan sonra gönderilir; gecikebilir ya da hiç gelmeyebilir. Acil durumda 112'yi ara.</p>
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse en üstteki tarih güncellenir.</p>
+<h2>İletişim</h2>
+<p><a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a></p><nav><a href="./">Destek</a> · <a href="privacy.html">English</a></nav>
+</main></body></html>
