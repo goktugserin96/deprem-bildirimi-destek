@@ -8,6 +8,6 @@
   "minimum_key": ["ios", "minimum"],
   "latest_key": ["ios", "latest"],
   "state_path": ".github/surum-takip/durum.json",
-  "grace_hours": 24,
+  "grace_hours": 72,
   "hold": false
 }
